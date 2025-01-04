@@ -1,29 +1,14 @@
 # README #
 
-This README would normally document whatever steps are necessary to get your application up and running.
+## Rabbit MQ Docs
+https://www.rabbitmq.com/tutorials
 
-### What is this repository for? ###
+### Admin UI ###
+URL: http://localhost:15672 \
+Login: guest \
+Pass: guest
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
-
-### How do I get set up? ###
-
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
-
-### Contribution guidelines ###
-
-* Writing tests
-* Code review
-* Other guidelines
-
-### Who do I talk to? ###
-
-* Repo owner or admin
-* Other community or team contact
+### Send Message to RabbitMQ ###
+`
+docker run --rm -it --net=rabbitmq_default -e MQ_HOST=rabbitmq backend:local python src/send.py
+`
